@@ -1,0 +1,61 @@
+{
+  "navbar": {
+    "planYourTrip": "Plan Your Trip",
+    "aiAssistance": "AI Assistance",
+    "tripIdeas": "Trip Ideas",
+    "virtualGuide": "Virtual Guide",
+    "destinations": "Destinations",
+    "itineraries": "Itineraries",
+    "chatWithAI": "Chat with AI",
+    "travelTips": "Travel Tips",
+    "login": "Login",
+    "logout": "Logout",
+    "searchPlaceholder": "Places to go, things to do...",
+    "nearby": "Nearby",
+    "recentlyViewed": "Recently Viewed",
+    "language": "Language",
+    "english": "English",
+    "spanish": "Spanish",
+    "bookings": "Bookings"
+  },
+  "common": {
+    "welcome": "Welcome to Safarly",
+    "explore": "Explore",
+    "discover": "Discover",
+    "learnMore": "Learn More",
+    "close": "Close",
+    "open": "Open",
+    "search": "Search",
+    "cancel": "Cancel",
+    "save": "Save",
+    "edit": "Edit",
+    "delete": "Delete",
+    "readMore": "Read More"
+  },
+  "home": {
+    "title": "Discover Your Next Adventure",
+    "subtitle": "Plan, explore, and experience the world with AI-powered travel recommendations",
+    "getStarted": "Get Started",
+    "popularDestinations": "Popular Destinations",
+    "featuredTrips": "Featured Trips",
+    "travelTips": "Travel Tips",
+    "weekendGetaways": "Your Next Weekend Getaway",
+    "weekendDescription": "Perfect escapes from Bengaluru",
+    "globalDestinations": "Iconic Global Destinations",
+    "globalDescription": "Must-visit places around the world",
+    "featuredActivities": "Featured Activities",
+    "activitiesDescription": "Unique experiences to elevate your journey",
+    "tipsDescription": "Expert advice for a seamless travel experience",
+    "stayInspired": "Stay Inspired",
+    "newsletterDescription": "Subscribe to our newsletter for travel tips and exclusive deals.",
+    "enterEmail": "Enter your email",
+    "subscribe": "Subscribe"
+  },
+  "footer": {
+    "about": "About",
+    "contact": "Contact",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "rights": "All rights reserved"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "navbar": {
+    "planYourTrip": "Planifica Tu Viaje",
+    "aiAssistance": "Asistencia IA",
+    "tripIdeas": "Ideas de Viaje",
+    "virtualGuide": "Guía Virtual",
+    "destinations": "Destinos",
+    "itineraries": "Itinerarios",
+    "chatWithAI": "Chatea con IA",
+    "travelTips": "Consejos de Viaje",
+    "login": "Iniciar Sesión",
+    "logout": "Cerrar Sesión",
+    "searchPlaceholder": "Lugares a visitar, cosas que hacer...",
+    "nearby": "Cerca",
+    "recentlyViewed": "Visto Recientemente",
+    "language": "Idioma",
+    "english": "Inglés",
+    "spanish": "Español",
+    "bookings": "Reservas"
+  },
+  "common": {
+    "welcome": "Bienvenido a Safarly",
+    "explore": "Explorar",
+    "discover": "Descubrir",
+    "learnMore": "Saber Más",
+    "close": "Cerrar",
+    "open": "Abrir",
+    "search": "Buscar",
+    "cancel": "Cancelar",
+    "save": "Guardar",
+    "edit": "Editar",
+    "delete": "Eliminar",
+    "readMore": "Leer Más"
+  },
+  "home": {
+    "title": "Descubre Tu Próxima Aventura",
+    "subtitle": "Planifica, explora y experimenta el mundo con recomendaciones de viaje impulsadas por IA",
+    "getStarted": "Comenzar",
+    "popularDestinations": "Destinos Populares",
+    "featuredTrips": "Viajes Destacados",
+    "travelTips": "Consejos de Viaje",
+    "weekendGetaways": "Tu Próximo Fin de Semana",
+    "weekendDescription": "Escapadas perfectas desde Bengaluru",
+    "globalDestinations": "Destinos Globales Icónicos",
+    "globalDescription": "Lugares imperdibles alrededor del mundo",
+    "featuredActivities": "Actividades Destacadas",
+    "activitiesDescription": "Experiencias únicas para elevar tu viaje",
+    "tipsDescription": "Consejos expertos para una experiencia de viaje sin problemas",
+    "stayInspired": "Mantente Inspirado",
+    "newsletterDescription": "Suscríbete a nuestro boletín para consejos de viaje y ofertas exclusivas.",
+    "enterEmail": "Ingresa tu email",
+    "subscribe": "Suscribirse"
+  },
+  "footer": {
+    "about": "Acerca de",
+    "contact": "Contacto",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos de Servicio",
+    "rights": "Todos los derechos reservados"
+  }
+}

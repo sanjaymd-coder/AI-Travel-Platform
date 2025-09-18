@@ -1,0 +1,61 @@
+{
+    "navbar": {
+      "planYourTrip": "ನಿಮ್ಮ ಪ್ರವಾಸವನ್ನು ಯೋಜಿಸಿ",
+      "aiAssistance": "ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆಯ ಸಹಾಯ",
+      "tripIdeas": "ಪ್ರವಾಸ ಕಲ್ಪನೆಗಳು",
+      "virtualGuide": "ವರ್ಚುವಲ್ ಮಾರ್ಗದರ್ಶಿ",
+      "destinations": "ಗಮ್ಯಸ್ಥಾನಗಳು",
+      "itineraries": "ಪ್ರವಾಸ ಯೋಜನೆಗಳು",
+      "chatWithAI": "AI ಜೊತೆ ಚಾಟ್ ಮಾಡಿ",
+      "travelTips": "ಪ್ರಯಾಣ ಸಲಹೆಗಳು",
+      "login": "ಲಾಗಿನ್",
+      "logout": "ಲಾಗ್ ಔಟ್",
+      "searchPlaceholder": "ಹೋಗುವ ಸ್ಥಳಗಳು, ಮಾಡುವ ಕೆಲಸಗಳು...",
+      "nearby": "ಸಮೀಪದ",
+      "recentlyViewed": "ಇತ್ತೀಚೆಗೆ ವೀಕ್ಷಿಸಿದವು",
+      "language": "ಭಾಷೆ",
+      "english": "ಇಂಗ್ಲಿಷ್",
+      "spanish": "ಸ್ಪ್ಯಾನಿಷ್",
+      "bookings": "ಬುಕಿಂಗ್‌ಗಳು"
+    },
+    "common": {
+      "welcome": "Safarly ಗೆ ಸ್ವಾಗತ",
+      "explore": "ಅನ್ವೇಷಿಸಿ",
+      "discover": "ಹುಡುಕಿ",
+      "learnMore": "ಇನ್ನಷ್ಟು ತಿಳಿಯಿರಿ",
+      "close": "ಮುಚ್ಚಿ",
+      "open": "ತೆರೆಯಿರಿ",
+      "search": "ಹುಡುಕಿ",
+      "cancel": "ರದ್ದುಮಾಡಿ",
+      "save": "ಉಳಿಸಿ",
+      "edit": "ಸಂಪಾದಿಸಿ",
+      "delete": "ಅಳಿಸಿ",
+      "readMore": "ಇನ್ನಷ್ಟು ಓದಿ"
+    },
+    "home": {
+      "title": "ನಿಮ್ಮ ಮುಂದಿನ ಸಾಹಸವನ್ನು ಕಂಡುಹಿಡಿಯಿರಿ",
+      "subtitle": "AI-ನಿಂದ ಚಾಲಿತವಾದ ಪ್ರವಾಸ ಶಿಫಾರಸುಗಳೊಂದಿಗೆ ಯೋಜಿಸಿ, ಅನ್ವೇಷಿಸಿ ಮತ್ತು ಅನುಭವಿಸಿ",
+      "getStarted": "ಪ್ರಾರಂಭಿಸಿ",
+      "popularDestinations": "ಜನಪ್ರಿಯ ಗಮ್ಯಸ್ಥಾನಗಳು",
+      "featuredTrips": "ವಿಶೇಷ ಪ್ರವಾಸಗಳು",
+      "travelTips": "ಪ್ರಯಾಣ ಸಲಹೆಗಳು",
+      "weekendGetaways": "ನಿಮ್ಮ ಮುಂದಿನ ವಾರಾಂತ್ಯದ ಪ್ರವಾಸ",
+      "weekendDescription": "ಬೆಂಗಳೂರುನಿಂದ ಪರಿಪೂರ್ಣ ಪ್ರವಾಸಗಳು",
+      "globalDestinations": "ಪ್ರಸಿದ್ಧ ಜಾಗತಿಕ ಗಮ್ಯಸ್ಥಾನಗಳು",
+      "globalDescription": "ವಿಶ್ವದ ಅವಶ್ಯ ಭೇಟಿ ನೀಡಬೇಕಾದ ಸ್ಥಳಗಳು",
+      "featuredActivities": "ವಿಶೇಷ ಚಟುವಟಿಕೆಗಳು",
+      "activitiesDescription": "ನಿಮ್ಮ ಪ್ರವಾಸವನ್ನು ಸಮೃದ್ಧಗೊಳಿಸಲು ವಿಶಿಷ್ಟ ಅನುಭವಗಳು",
+      "tipsDescription": "ನಿರಂತರ ಪ್ರವಾಸ ಅನುಭವಕ್ಕಾಗಿ ತಜ್ಞರ ಸಲಹೆಗಳು",
+      "stayInspired": "ಪ್ರೇರಿತರಾಗಿ ಉಳಿಯಿರಿ",
+      "newsletterDescription": "ಪ್ರಯಾಣ ಸಲಹೆಗಳು ಮತ್ತು ವಿಶೇಷ ಆಫರ್‌ಗಳಿಗೆ ನಮ್ಮ ನ್ಯೂಸ್‌ಲೆಟರ್‌ಗೆ ಚಂದಾದಾರರಾಗಿ.",
+      "enterEmail": "ನಿಮ್ಮ ಇಮೇಲ್ ನಮೂದಿಸಿ",
+      "subscribe": "ಚಂದಾದಾರರಾಗಿ"
+    },
+    "footer": {
+      "about": "ಬಗ್ಗೆ",
+      "contact": "ಸಂಪರ್ಕ",
+      "privacy": "ಗೌಪ್ಯತಾ ನೀತಿ",
+      "terms": "ಸೇವಾ ನಿಯಮಗಳು",
+      "rights": "ಎಲ್ಲ ಹಕ್ಕುಗಳನ್ನು ಕಾಯ್ದಿರಿಸಲಾಗಿದೆ"
+    }
+  }

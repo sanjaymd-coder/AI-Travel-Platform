@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+/* Ensure the app uses the full viewport without side gaps */
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+}
+
+/* Global theming: neon dark mode */
+.dark {
+  --bg-color: #0b0f17;
+  --card-color: #0f1420;
+  --text-color: #e6f0ff;
+  --muted-text: #9bb3d1;
+  --neon: #00e5ff;
+  --hover-color: #121a26;
+}
+
+/* Apply background/text colors site-wide */
+html.dark body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+/* Useful utility classes when dark is active */
+.dark .neon-border {
+  box-shadow: 0 0 0 1px rgba(0,229,255,0.4), 0 0 16px rgba(0,229,255,0.25);
+}
+.dark .neon-text {
+  text-shadow: 0 0 10px rgba(0,229,255,0.5);
+  color: var(--text-color);
+}
